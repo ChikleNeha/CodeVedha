@@ -1,0 +1,5 @@
+# Ignore frontend dependencies
+frontend/node_modules/
+
+# Ignore backend environment variables
+backend/.env
